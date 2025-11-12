@@ -50,12 +50,6 @@ Run the program:
 
 python cayview.py
 
-🎥 Demo Video
-
-▶️ Watch CayView Demo (Google Drive)
-
-Demo includes:
-
 Splash video animation
 
 Running multiple browsers
@@ -69,6 +63,7 @@ Auto shutdown after view count
 For convenience, you can also download the pre-built EXE file here:
 
 ➡ Download CayView.exe (Google Drive)
+https://drive.google.com/drive/folders/1efehv7_arzDC_2SMCeVCFpigsC14aHPE?usp=drive_link
 
 🧑‍💻 Author
 
